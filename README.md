@@ -2,7 +2,7 @@
 
 This repository provides the public integration views for the `PLL_TOP` hard macro in the ICS55 55 nm process.
 
-Version: `PLL_V02p1`
+Version: `PLL_V02p2`
 
 License: to be determined.
 
