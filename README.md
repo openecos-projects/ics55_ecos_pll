@@ -103,4 +103,4 @@ This `PLL_TOP` version has been fabricated as part of an SoC and operated succes
 
 The repository name follows the [open-pdks IP naming convention](https://github.com/fossi-foundation/open-pdks#ip-naming-conventions): `ics55_ecos_pll`. `PLL_TOP` is the stable top-level cell name shared by the Verilog, LEF, CDL, and Liberty views.
 
-For another ICS55 package using the same view-oriented layout, see [ICsprout 55 IO](https://github.com/openecos-projects/icsprout55-pdk/tree/main/IP/IO/ICsprout_55LLULP1233_IO_251013).
+For another ICS55 package using the same view-oriented layout, see [ICsprout 55 IO](https://github.com/openecos-projects/icsprout55-pdk/tree/main/IP/IO).
