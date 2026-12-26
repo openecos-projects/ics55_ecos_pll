@@ -1,0 +1,1414 @@
+
+* SPICE NETLIST
+***************************************
+
+.SUBCKT var1p2_npd_nw_lp POS NEG
+.ENDS
+***************************************
+.SUBCKT var2p5_npd_nw_lp POS NEG
+.ENDS
+***************************************
+.SUBCKT var3p3_npd_nw_lp POS NEG
+.ENDS
+***************************************
+.SUBCKT re_ndif_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_pdif_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_ndif_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_pdif_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_ndif_sab_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_pdif_sab_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_ndif_sab_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_pdif_sab_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_nwaa_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_nwsti_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_nwaa_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_nwsti_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_npo_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_ppo_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_npo_sab_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_ppo_sab_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_hrpo_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_npo_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_ppo_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_npo_sab_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_ppo_sab_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_hrpo_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_m1_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_m2_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_m1_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_m2_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_m3_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_m4_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_m5_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_m6_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_m3_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_m4_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_m5_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_m6_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_tm2_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_tm2_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT re_alpa_2t POS NEG
+.ENDS
+***************************************
+.SUBCKT re_alpa_3t POS NEG SUB
+.ENDS
+***************************************
+.SUBCKT mom_2t PLUS MINUS
+.ENDS
+***************************************
+.SUBCKT mom_3t PLUS MINUS B
+.ENDS
+***************************************
+
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  PLL55N
+* Top Cell Name: PLL_TOP
+* View Name:     schematic
+* Netlisted on:  Jan  4 10:25:16 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    BUFX2H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT BUFX2H9R A VDD VSS Y
+*.PININFO A:B VDD:B VSS:B Y:B
+MMI0_MXNA1 ny A VSS VSS nm1p2_svt_lp W=280n L=6e-08 MR=1
+MMI0_MXNA1_2 ny A VSS VSS nm1p2_svt_lp W=280n L=6e-08 MR=1
+MMI1_MXNA1 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_2 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA1 ny A VDD VDD pm1p2_svt_lp W=390n L=6e-08 MR=1
+MMI0_MXPA1_2 ny A VDD VDD pm1p2_svt_lp W=390n L=6e-08 MR=1
+MMI1_MXPA1 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    INVX2H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT INVX2H9R A VDD VSS Y
+*.PININFO A:B VDD:B VSS:B Y:B
+MMI0_MXNA1 Y A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXNA1_2 Y A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA1 Y A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1_2 Y A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    TIEHIX1H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT TIEHIX1H9R VDD VSS Y
+*.PININFO VDD:B VSS:B Y:B
+MMXNhi lo hi VSS VSS nm1p2_svt_lp W=150n L=6e-08 MR=1
+MMXNlo lo lo VSS VSS nm1p2_svt_lp W=150n L=6e-08 MR=1
+MMXPlo1 hi lo VDD VDD pm1p2_svt_lp W=150n L=6e-08 MR=1
+MMXPlo2 Y lo VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    DFFRX4H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT DFFRX4H9R CK D Q QN RDN VDD VSS
+*.PININFO CK:B D:B Q:B QN:B RDN:B VDD:B VSS:B
+MMM9 pm cn net69 VSS nm1p2_svt_lp W=430n L=6e-08 MR=1
+MMM44 net_0104 RDN VSS VSS nm1p2_svt_lp W=430n L=6e-08 MR=1
+MMM7 net69 D net_0104 VSS nm1p2_svt_lp W=430n L=6e-08 MR=1
+MMM11 net_0119 net_0154 net52 VSS nm1p2_svt_lp W=2e-07 L=6e-08 MR=1
+MMM12 net52 c pm VSS nm1p2_svt_lp W=2e-07 L=6e-08 MR=1
+MMM42 VSS RDN net_0119 VSS nm1p2_svt_lp W=2e-07 L=6e-08 MR=1
+MMM45 QN net43 VSS VSS nm1p2_svt_lp W=430n L=6e-08 MR=2
+MMM27 cn CK VSS VSS nm1p2_svt_lp W=290n L=6e-08 MR=1
+MMM19 Q s VSS VSS nm1p2_svt_lp W=430n L=6e-08 MR=2
+MMM40 net_099 RDN VSS VSS nm1p2_svt_lp W=330n L=6e-08 MR=2
+MMM39 s net43 net_099 VSS nm1p2_svt_lp W=330n L=6e-08 MR=2
+MMM24 net48 cn net43 VSS nm1p2_svt_lp W=2e-07 L=6e-08 MR=1
+MMM23 VSS s net48 VSS nm1p2_svt_lp W=2e-07 L=6e-08 MR=1
+MMM30 c cn VSS VSS nm1p2_svt_lp W=430n L=6e-08 MR=1
+MMM3 net_0154 c net43 VSS nm1p2_svt_lp W=340n L=6e-08 MR=1
+MMM0 net_0154 pm VSS VSS nm1p2_svt_lp W=340n L=6e-08 MR=1
+MMM10 pm c net128 VDD pm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMM8 net128 D VDD VDD pm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMM25 net109 c net43 VDD pm1p2_svt_lp W=3e-07 L=6e-08 MR=1
+MMM26 VDD s net109 VDD pm1p2_svt_lp W=3e-07 L=6e-08 MR=1
+MMM46 QN net43 VDD VDD pm1p2_svt_lp W=650n L=6e-08 MR=2
+MMM28 cn CK VDD VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMM20 Q s VDD VDD pm1p2_svt_lp W=650n L=6e-08 MR=2
+MMM14 net117 cn pm VDD pm1p2_svt_lp W=3e-07 L=6e-08 MR=1
+MMM13 VDD net_0154 net117 VDD pm1p2_svt_lp W=3e-07 L=6e-08 MR=1
+MMM38 s net43 VDD VDD pm1p2_svt_lp W=550n L=6e-08 MR=1
+MMM41 s RDN VDD VDD pm1p2_svt_lp W=3e-07 L=6e-08 MR=1
+MMM43 pm RDN VDD VDD pm1p2_svt_lp W=3e-07 L=6e-08 MR=1
+MMM29 c cn VDD VDD pm1p2_svt_lp W=650n L=6e-08 MR=1
+MMM4 net_0154 cn net43 VDD pm1p2_svt_lp W=530n L=6e-08 MR=1
+MMM1 net_0154 pm VDD VDD pm1p2_svt_lp W=530n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    DLY2X2H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT DLY2X2H9R A VDD VSS Y
+*.PININFO A:B VDD:B VSS:B Y:B
+MMI0_MXNOE ny A XI0_n1 VSS nm1p2_svt_lp W=345n L=6e-08 MR=1
+MMI0_MXNA1 XI0_n1 A VSS VSS nm1p2_svt_lp W=345n L=6e-08 MR=1
+MMXN0 VSS ny VSS VSS nm1p2_svt_lp W=345n L=6e-08 MR=1
+MMI1_MXNA1 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_2 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPOEN ny A XI0_p1 VDD pm1p2_svt_lp W=480n L=6e-08 MR=1
+MMI0_MXPA1 XI0_p1 A VDD VDD pm1p2_svt_lp W=480n L=6e-08 MR=1
+MMXP0 VDD ny VDD VDD pm1p2_svt_lp W=480n L=6e-08 MR=1
+MMI1_MXPA1 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    TIELOX1H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT TIELOX1H9R VDD VSS Y
+*.PININFO VDD:B VSS:B Y:B
+MMXNhi1 lo hi VSS VSS nm1p2_svt_lp W=150n L=6e-08 MR=1
+MMXNhi2 Y hi VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMXPlo hi lo VDD VDD pm1p2_svt_lp W=150n L=6e-08 MR=1
+MMXPhi hi hi VDD VDD pm1p2_svt_lp W=150n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    NAND2X2H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT NAND2X2H9R A B VDD VSS Y
+*.PININFO A:B B:B VDD:B VSS:B Y:B
+MMI0_MXPA2 Y B VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI0_MXPA1 Y A VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI0_MXPA1_2 Y A VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI0_MXPA2_2 Y B VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI0_MXNA1_2 Y A XI0_n1__2 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA2_2 XI0_n1__2 B VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA1 Y A XI0_n1 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA2 XI0_n1 B VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    AND2X2H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT AND2X2H9R A B VDD VSS Y
+*.PININFO A:B B:B VDD:B VSS:B Y:B
+MMI0_MXNA1 ny A XI0_n1 VSS nm1p2_svt_lp W=485n L=6e-08 MR=1
+MMI0_MXNA2 XI0_n1 B VSS VSS nm1p2_svt_lp W=485n L=6e-08 MR=1
+MMI1_MXNA1 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_2 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA2 ny B VDD VDD pm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI0_MXPA1 ny A VDD VDD pm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI1_MXPA1 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    BUFX1H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT BUFX1H9R A VDD VSS Y
+*.PININFO A:B VDD:B VSS:B Y:B
+MMI0_MXNA1 ny A VSS VSS nm1p2_svt_lp W=3e-07 L=6e-08 MR=1
+MMI1_MXNA1 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA1 ny A VDD VDD pm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXPA1 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_PFD
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_PFD DN DVDD DVSS EN FBKCLK REFCLK UP
+*.PININFO EN:I FBKCLK:I REFCLK:I DN:O UP:O DVDD:B DVSS:B
+XI33 DNX2 DVDD DVSS DNX3 / BUFX2H9R
+XI27 DNX1 DVDD DVSS DNX2 / BUFX2H9R
+XI26 UPX1 DVDD DVSS UPX2 / BUFX2H9R
+XI37 XX2 DVDD DVSS UPX3 / INVX2H9R
+XI22 DVDD DVSS TIEH / TIEHIX1H9R
+XI23 FBKCLK TIEH DNX1 net6 RN DVDD DVSS / DFFRX4H9R
+XI16 REFCLK TIEH UPX1 net4 RN DVDD DVSS / DFFRX4H9R
+XI47 RND3 DVDD DVSS RN / DLY2X2H9R
+XI46 RND2 DVDD DVSS RND3 / DLY2X2H9R
+XI45 RND1 DVDD DVSS RND2 / DLY2X2H9R
+XI44 RNPRE DVDD DVSS RND1 / DLY2X2H9R
+MPM0 XX2 TIEL UPX2 DVDD pm1p2_svt_lp W=585n L=60n MR=2
+XI35 DVDD DVSS TIEL / TIELOX1H9R
+MNM0 UPX2 TIEH XX2 DVSS nm1p2_svt_lp W=420n L=60n MR=2
+XI39 UPX2 DNX2 DVDD DVSS net8 / NAND2X2H9R
+XI40 EN net8 DVDD DVSS RNPRE / AND2X2H9R
+XI36 DNX3 DVDD DVSS DN / BUFX1H9R
+XI34 UPX3 DVDD DVSS UP / BUFX1H9R
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N_layout1
+* Cell Name:    unitcap_pm1p2_1pf
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT unitcap_pm1p2_1pf MINUS PLUS
+*.PININFO MINUS:B PLUS:B
+XC0 PLUS MINUS mom_2t LF=10.11u NF=39 TM=3 BM=1 MR=1
+MNM0 MINUS PLUS MINUS MINUS pm1p2_svt_lp W=10u L=8.6u MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    INVX1H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT INVX1H9R A VDD VSS Y
+*.PININFO A:B VDD:B VSS:B Y:B
+MMI0_MXNA1 Y A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA1 Y A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N_layout1
+* Cell Name:    unitcap_nm1p2_1pf
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT unitcap_nm1p2_1pf MINUS PLUS
+*.PININFO MINUS:B PLUS:B
+MNM0 MINUS PLUS MINUS MINUS nm1p2_svt_lp W=10u L=8.6u MR=1
+XC0 PLUS MINUS mom_2t LF=10.11u NF=39 TM=3 BM=1 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_CP
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_CP AVDD AVSS DN ENA IB10U UP VCTRL
+*.PININFO AVDD:I AVSS:I DN:I ENA:I IB10U:I UP:I VCTRL:B
+MPM15 VCTRL AVDD AVDD AVDD pm1p2_svt_lp W=4u L=2u MR=2
+MPM13 IB10U AVDD AVDD AVDD pm1p2_svt_lp W=4u L=2u MR=2
+MPM14 VBN AVDD AVDD AVDD pm1p2_svt_lp W=4u L=2u MR=2
+MPM9 IB10U ENA AVDD AVDD pm1p2_svt_lp W=1u L=60n MR=2
+MPM6 net3 UP AVDD AVDD pm1p2_svt_lp W=1u L=60n MR=1
+MPM5 VCTRL IB10U net3 AVDD pm1p2_svt_lp W=4u L=4u MR=4
+MPM4 net16 TIEL AVDD AVDD pm1p2_svt_lp W=1u L=60n MR=1
+MPM3 net2 TIEL AVDD AVDD pm1p2_svt_lp W=1u L=60n MR=1
+MPM2 VBN IB10U net16 AVDD pm1p2_svt_lp W=4u L=4u MR=4
+MPM0 IB10U IB10U net2 AVDD pm1p2_svt_lp W=4u L=4u MR=4
+MNM5 VBN ENB AVSS AVSS nm1p2_svt_lp W=1u L=60n MR=1
+MNM8 AVSS AVSS AVSS AVSS nm1p2_svt_lp W=4u L=2u MR=2
+MNM9 AVSS AVSS AVSS AVSS nm1p2_svt_lp W=1u L=60n MR=4
+MNM3 net8 DN AVSS AVSS nm1p2_svt_lp W=1u L=60n MR=1
+MNM2 net1 TIEH AVSS AVSS nm1p2_svt_lp W=1u L=60n MR=1
+MNM1 VCTRL VBN net8 AVSS nm1p2_svt_lp W=4u L=4u MR=2
+MNM0 VBN VBN net1 AVSS nm1p2_svt_lp W=4u L=4u MR=2
+XI1 AVDD AVSS TIEH / TIEHIX1H9R
+XI2 AVDD AVSS TIEL / TIELOX1H9R
+XI6<1> AVDD IB10U / unitcap_pm1p2_1pf
+XI6<0> AVDD IB10U / unitcap_pm1p2_1pf
+XI7 ENA AVDD AVSS ENB / INVX1H9R
+XI5<1> AVSS VBN / unitcap_nm1p2_1pf
+XI5<0> AVSS VBN / unitcap_nm1p2_1pf
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_LPF
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_LPF AVDD AVSS EN IVCO VCTRL
+*.PININFO EN:I AVDD:B AVSS:B IVCO:B VCTRL:B
+XC1 net1 AVDD mom_2t LF=10.11u NF=39 TM=3 BM=1 MR=2
+XC0 VCTRL AVDD mom_2t LF=10.11u NF=39 TM=3 BM=1 MR=2
+MPM3 AVDD AVDD AVDD AVDD pm1p2_svt_lp W=4u L=1.2u MR=4
+MPM0 IVCO net1 AVDD AVDD pm1p2_svt_lp W=4u L=1.2u MR=1
+MPM2 IVCO VC AVDD AVDD pm1p2_svt_lp W=4u L=1.2u MR=8
+MPM1 VC RN AVDD AVDD pm1p2_svt_lp W=4u L=200n MR=1
+XI7 EN AVDD AVSS RN / BUFX2H9R
+XR5 net2 net2 re_ppo_sab_2t R=781.4332 W=1u L=1u MR=10
+XR4 net2 net2 re_ppo_sab_2t R=15.04847K W=1u L=20u MR=2
+XR1 VCTRL VC re_ppo_sab_2t R=30.09694K W=1u L=40u MR=1
+XR3 net1 VCTRL re_ppo_sab_2t R=15.04847K W=1u L=20u MR=1
+XI8<99> AVDD VC / unitcap_pm1p2_1pf
+XI8<98> AVDD VC / unitcap_pm1p2_1pf
+XI8<97> AVDD VC / unitcap_pm1p2_1pf
+XI8<96> AVDD VC / unitcap_pm1p2_1pf
+XI8<95> AVDD VC / unitcap_pm1p2_1pf
+XI8<94> AVDD VC / unitcap_pm1p2_1pf
+XI8<93> AVDD VC / unitcap_pm1p2_1pf
+XI8<92> AVDD VC / unitcap_pm1p2_1pf
+XI8<91> AVDD VC / unitcap_pm1p2_1pf
+XI8<90> AVDD VC / unitcap_pm1p2_1pf
+XI8<89> AVDD VC / unitcap_pm1p2_1pf
+XI8<88> AVDD VC / unitcap_pm1p2_1pf
+XI8<87> AVDD VC / unitcap_pm1p2_1pf
+XI8<86> AVDD VC / unitcap_pm1p2_1pf
+XI8<85> AVDD VC / unitcap_pm1p2_1pf
+XI8<84> AVDD VC / unitcap_pm1p2_1pf
+XI8<83> AVDD VC / unitcap_pm1p2_1pf
+XI8<82> AVDD VC / unitcap_pm1p2_1pf
+XI8<81> AVDD VC / unitcap_pm1p2_1pf
+XI8<80> AVDD VC / unitcap_pm1p2_1pf
+XI8<79> AVDD VC / unitcap_pm1p2_1pf
+XI8<78> AVDD VC / unitcap_pm1p2_1pf
+XI8<77> AVDD VC / unitcap_pm1p2_1pf
+XI8<76> AVDD VC / unitcap_pm1p2_1pf
+XI8<75> AVDD VC / unitcap_pm1p2_1pf
+XI8<74> AVDD VC / unitcap_pm1p2_1pf
+XI8<73> AVDD VC / unitcap_pm1p2_1pf
+XI8<72> AVDD VC / unitcap_pm1p2_1pf
+XI8<71> AVDD VC / unitcap_pm1p2_1pf
+XI8<70> AVDD VC / unitcap_pm1p2_1pf
+XI8<69> AVDD VC / unitcap_pm1p2_1pf
+XI8<68> AVDD VC / unitcap_pm1p2_1pf
+XI8<67> AVDD VC / unitcap_pm1p2_1pf
+XI8<66> AVDD VC / unitcap_pm1p2_1pf
+XI8<65> AVDD VC / unitcap_pm1p2_1pf
+XI8<64> AVDD VC / unitcap_pm1p2_1pf
+XI8<63> AVDD VC / unitcap_pm1p2_1pf
+XI8<62> AVDD VC / unitcap_pm1p2_1pf
+XI8<61> AVDD VC / unitcap_pm1p2_1pf
+XI8<60> AVDD VC / unitcap_pm1p2_1pf
+XI8<59> AVDD VC / unitcap_pm1p2_1pf
+XI8<58> AVDD VC / unitcap_pm1p2_1pf
+XI8<57> AVDD VC / unitcap_pm1p2_1pf
+XI8<56> AVDD VC / unitcap_pm1p2_1pf
+XI8<55> AVDD VC / unitcap_pm1p2_1pf
+XI8<54> AVDD VC / unitcap_pm1p2_1pf
+XI8<53> AVDD VC / unitcap_pm1p2_1pf
+XI8<52> AVDD VC / unitcap_pm1p2_1pf
+XI8<51> AVDD VC / unitcap_pm1p2_1pf
+XI8<50> AVDD VC / unitcap_pm1p2_1pf
+XI8<49> AVDD VC / unitcap_pm1p2_1pf
+XI8<48> AVDD VC / unitcap_pm1p2_1pf
+XI8<47> AVDD VC / unitcap_pm1p2_1pf
+XI8<46> AVDD VC / unitcap_pm1p2_1pf
+XI8<45> AVDD VC / unitcap_pm1p2_1pf
+XI8<44> AVDD VC / unitcap_pm1p2_1pf
+XI8<43> AVDD VC / unitcap_pm1p2_1pf
+XI8<42> AVDD VC / unitcap_pm1p2_1pf
+XI8<41> AVDD VC / unitcap_pm1p2_1pf
+XI8<40> AVDD VC / unitcap_pm1p2_1pf
+XI8<39> AVDD VC / unitcap_pm1p2_1pf
+XI8<38> AVDD VC / unitcap_pm1p2_1pf
+XI8<37> AVDD VC / unitcap_pm1p2_1pf
+XI8<36> AVDD VC / unitcap_pm1p2_1pf
+XI8<35> AVDD VC / unitcap_pm1p2_1pf
+XI8<34> AVDD VC / unitcap_pm1p2_1pf
+XI8<33> AVDD VC / unitcap_pm1p2_1pf
+XI8<32> AVDD VC / unitcap_pm1p2_1pf
+XI8<31> AVDD VC / unitcap_pm1p2_1pf
+XI8<30> AVDD VC / unitcap_pm1p2_1pf
+XI8<29> AVDD VC / unitcap_pm1p2_1pf
+XI8<28> AVDD VC / unitcap_pm1p2_1pf
+XI8<27> AVDD VC / unitcap_pm1p2_1pf
+XI8<26> AVDD VC / unitcap_pm1p2_1pf
+XI8<25> AVDD VC / unitcap_pm1p2_1pf
+XI8<24> AVDD VC / unitcap_pm1p2_1pf
+XI8<23> AVDD VC / unitcap_pm1p2_1pf
+XI8<22> AVDD VC / unitcap_pm1p2_1pf
+XI8<21> AVDD VC / unitcap_pm1p2_1pf
+XI8<20> AVDD VC / unitcap_pm1p2_1pf
+XI8<19> AVDD VC / unitcap_pm1p2_1pf
+XI8<18> AVDD VC / unitcap_pm1p2_1pf
+XI8<17> AVDD VC / unitcap_pm1p2_1pf
+XI8<16> AVDD VC / unitcap_pm1p2_1pf
+XI8<15> AVDD VC / unitcap_pm1p2_1pf
+XI8<14> AVDD VC / unitcap_pm1p2_1pf
+XI8<13> AVDD VC / unitcap_pm1p2_1pf
+XI8<12> AVDD VC / unitcap_pm1p2_1pf
+XI8<11> AVDD VC / unitcap_pm1p2_1pf
+XI8<10> AVDD VC / unitcap_pm1p2_1pf
+XI8<9> AVDD VC / unitcap_pm1p2_1pf
+XI8<8> AVDD VC / unitcap_pm1p2_1pf
+XI8<7> AVDD VC / unitcap_pm1p2_1pf
+XI8<6> AVDD VC / unitcap_pm1p2_1pf
+XI8<5> AVDD VC / unitcap_pm1p2_1pf
+XI8<4> AVDD VC / unitcap_pm1p2_1pf
+XI8<3> AVDD VC / unitcap_pm1p2_1pf
+XI8<2> AVDD VC / unitcap_pm1p2_1pf
+XI8<1> AVDD VC / unitcap_pm1p2_1pf
+XI8<0> AVDD VC / unitcap_pm1p2_1pf
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_ICO
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_ICO AGND_VCO CKOUT DVDD DVSS ICCO RST
+*.PININFO AGND_VCO:I DVDD:I DVSS:I ICCO:I RST:I CKOUT:O
+MPM9 CKOUT net3 DVDD DVDD pm1p2_svt_lp W=2u L=60n MR=2
+MPM8 net3 net10 DVDD DVDD pm1p2_svt_lp W=2u L=60n MR=1
+MPM6 net10 net6 net7 DVDD pm1p2_svt_lp W=2u L=60n MR=4
+MPM7 net7 RST DVDD DVDD pm1p2_svt_lp W=2u L=60n MR=4
+MPM3 net1 N1 ICCO ICCO pm1p2_svt_lp W=2u L=90n MR=1
+MPM2 N1 N3 ICCO ICCO pm1p2_svt_lp W=2u L=90n MR=3
+MPM1 N3 N2 ICCO ICCO pm1p2_svt_lp W=2u L=90n MR=3
+MPM0 N2 N1 ICCO ICCO pm1p2_svt_lp W=2u L=90n MR=3
+MNM7 CKOUT net3 DVSS DVSS nm1p2_svt_lp W=1u L=60n MR=2
+MNM6 net3 net10 DVSS DVSS nm1p2_svt_lp W=1u L=60n MR=1
+MNM4 net1 N1 AGND_VCO AGND_VCO nm1p2_svt_lp W=1u L=90n MR=1
+MNM5 net10 net6 DVSS DVSS nm1p2_svt_lp W=1u L=90n MR=4
+MNM2 N1 N3 AGND_VCO AGND_VCO nm1p2_svt_lp W=1u L=90n MR=3
+MNM1 N3 N2 AGND_VCO AGND_VCO nm1p2_svt_lp W=1u L=90n MR=3
+MNM0 N2 N1 AGND_VCO AGND_VCO nm1p2_svt_lp W=1u L=90n MR=3
+XC0 net6 net1 mom_2t LF=7.5u NF=160 TM=3 BM=1 MR=1
+XC4 net6 net1 mom_2t LF=6u NF=96 TM=3 BM=1 MR=1
+XR0 net6 net10 re_ppo_sab_2t R=150.8421K W=420n L=80u MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    BUFX9H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT BUFX9H9R A VDD VSS Y
+*.PININFO A:B VDD:B VSS:B Y:B
+MMI0_MXNA1 ny A VSS VSS nm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI0_MXNA1_2 ny A VSS VSS nm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI0_MXNA1_3 ny A VSS VSS nm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI0_MXNA1_4 ny A VSS VSS nm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI0_MXNA1_5 ny A VSS VSS nm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI0_MXNA1_6 ny A VSS VSS nm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI1_MXNA1 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_2 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_3 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_4 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_5 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_6 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_7 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_8 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_9 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA1 ny A VDD VDD pm1p2_svt_lp W=560n L=6e-08 MR=1
+MMI0_MXPA1_2 ny A VDD VDD pm1p2_svt_lp W=560n L=6e-08 MR=1
+MMI0_MXPA1_3 ny A VDD VDD pm1p2_svt_lp W=560n L=6e-08 MR=1
+MMI0_MXPA1_4 ny A VDD VDD pm1p2_svt_lp W=560n L=6e-08 MR=1
+MMI0_MXPA1_5 ny A VDD VDD pm1p2_svt_lp W=560n L=6e-08 MR=1
+MMI0_MXPA1_6 ny A VDD VDD pm1p2_svt_lp W=560n L=6e-08 MR=1
+MMI1_MXPA1 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_3 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_4 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_5 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_6 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_7 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_8 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_9 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_VCO
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_VCO AGND CKOUT DVDD DVSS IVCO RSTB
+*.PININFO RSTB:I CKOUT:O AGND:B DVDD:B DVSS:B IVCO:B
+XI0 AGND CKICO DVDD DVSS IVCO RST / PLL_ICO
+XI14 RST DVDD DVSS RN / INVX2H9R
+XI13 RSTB DVDD DVSS RST / INVX2H9R
+XI16 CKBUF net9 CKDIV net9 RN DVDD DVSS / DFFRX4H9R
+XI15 CKICO DVDD DVSS CKBUF / BUFX9H9R
+XI17 CKDIV DVDD DVSS CKOUT / BUFX9H9R
+XI19<3> AGND IVCO / unitcap_nm1p2_1pf
+XI19<2> AGND IVCO / unitcap_nm1p2_1pf
+XI19<1> AGND IVCO / unitcap_nm1p2_1pf
+XI19<0> AGND IVCO / unitcap_nm1p2_1pf
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    BUFX6H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT BUFX6H9R A VDD VSS Y
+*.PININFO A:B VDD:B VSS:B Y:B
+MMI0_MXNA1 ny A VSS VSS nm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI0_MXNA1_2 ny A VSS VSS nm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI0_MXNA1_3 ny A VSS VSS nm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI0_MXNA1_4 ny A VSS VSS nm1p2_svt_lp W=4e-07 L=6e-08 MR=1
+MMI1_MXNA1 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_2 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_3 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_4 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_5 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_6 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA1 ny A VDD VDD pm1p2_svt_lp W=560n L=6e-08 MR=1
+MMI0_MXPA1_2 ny A VDD VDD pm1p2_svt_lp W=560n L=6e-08 MR=1
+MMI0_MXPA1_3 ny A VDD VDD pm1p2_svt_lp W=560n L=6e-08 MR=1
+MMI0_MXPA1_4 ny A VDD VDD pm1p2_svt_lp W=560n L=6e-08 MR=1
+MMI1_MXPA1 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_3 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_4 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_5 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_6 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    NAND2X4H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT NAND2X4H9R A B VDD VSS Y
+*.PININFO A:B B:B VDD:B VSS:B Y:B
+MMI0_MXPA1 Y A VDD VDD pm1p2_svt_lp W=530n L=6e-08 MR=1
+MMI0_MXPA2 Y B VDD VDD pm1p2_svt_lp W=530n L=6e-08 MR=1
+MMI0_MXPA2_2 Y B VDD VDD pm1p2_svt_lp W=530n L=6e-08 MR=1
+MMI0_MXPA1_2 Y A VDD VDD pm1p2_svt_lp W=530n L=6e-08 MR=1
+MMI0_MXPA1_3 Y A VDD VDD pm1p2_svt_lp W=530n L=6e-08 MR=1
+MMI0_MXPA2_3 Y B VDD VDD pm1p2_svt_lp W=530n L=6e-08 MR=1
+MMI0_MXNA1_2 Y A XI0_n1__2 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA2_2 XI0_n1__2 B VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA1_3 Y A XI0_n1__3 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA2_3 XI0_n1__3 B VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA2_4 XI0_n1__4 B VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA1_4 Y A XI0_n1__4 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA1 Y A XI0_n1 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA2 XI0_n1 B VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_DIV45
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_DIV45 CKOUT CLKIN DVDD DVSS EN MC
+*.PININFO CLKIN:I EN:I MC:I CKOUT:O DVDD:B DVSS:B
+XI13 CLKBUF Q3X Q3 net8 RN DVDD DVSS / DFFRX4H9R
+XI7 CLKBUF Q1 Q2 Q2N RN DVDD DVSS / DFFRX4H9R
+XI2 CLKBUF D1 Q1 net4 RN DVDD DVSS / DFFRX4H9R
+XI11 Q2N DVDD DVSS Q2X / INVX2H9R
+XI4 ENB DVDD DVSS RN / INVX2H9R
+XI3 EN DVDD DVSS ENB / INVX2H9R
+XI12 Q2X DVDD DVSS CKOUT / BUFX6H9R
+XI5 CLKIN DVDD DVSS CLKBUF / BUFX6H9R
+XI9 Q3 Q2 DVDD DVSS D1 / NAND2X4H9R
+XI10 Q2N MCBUF DVDD DVSS Q3X / NAND2X4H9R
+XI15 MC DVDD DVSS MCBUF / BUFX1H9R
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    OR2X2H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT OR2X2H9R A B VDD VSS Y
+*.PININFO A:B B:B VDD:B VSS:B Y:B
+MMI0_MXNA1 ny A VSS VSS nm1p2_svt_lp W=330n L=6e-08 MR=1
+MMI0_MXNA2 ny B VSS VSS nm1p2_svt_lp W=330n L=6e-08 MR=1
+MMI1_MXNA1 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_2 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA1_2 ny A XI0_p1__2 VDD pm1p2_svt_lp W=435n L=6e-08 MR=1
+MMI0_MXPA2_2 XI0_p1__2 B VDD VDD pm1p2_svt_lp W=435n L=6e-08 MR=1
+MMI0_MXPA1 ny A XI0_p1 VDD pm1p2_svt_lp W=435n L=6e-08 MR=1
+MMI0_MXPA2 XI0_p1 B VDD VDD pm1p2_svt_lp W=435n L=6e-08 MR=1
+MMI1_MXPA1 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    MUX2X2H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT MUX2X2H9R A B S0 VDD VSS Y
+*.PININFO A:B B:B S0:B VDD:B VSS:B Y:B
+MMI5_MXPA1 bs0 B VDD VDD pm1p2_svt_lp W=480n L=6e-08 MR=1
+MMI4_MXPA1 ans0 A VDD VDD pm1p2_svt_lp W=480n L=6e-08 MR=1
+MMI5_MXPA2 bs0 S0 VDD VDD pm1p2_svt_lp W=480n L=6e-08 MR=1
+MMI2_MXPA1 ns0 S0 VDD VDD pm1p2_svt_lp W=465n L=6e-08 MR=1
+MMI4_MXPA2 ans0 ns0 VDD VDD pm1p2_svt_lp W=480n L=6e-08 MR=1
+MMI3_MXPA2 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1_2 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA2_2 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI5_MXNA1 bs0 B XI5_n1 VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI5_MXNA2 XI5_n1 S0 VSS VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI4_MXNA2 XI4_n1 ns0 VSS VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI4_MXNA1 ans0 A XI4_n1 VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI3_MXNA2_2 XI3_n1__2 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1_2 Y ans0 XI3_n1__2 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1 Y ans0 XI3_n1 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA2 XI3_n1 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI2_MXNA1 ns0 S0 VSS VSS nm1p2_svt_lp W=3e-07 L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    NOR2X2H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT NOR2X2H9R A B VDD VSS Y
+*.PININFO A:B B:B VDD:B VSS:B Y:B
+MMI0_MXNA2 Y B VSS VSS nm1p2_svt_lp W=235n L=6e-08 MR=1
+MMI0_MXNA2_2 Y B VSS VSS nm1p2_svt_lp W=235n L=6e-08 MR=1
+MMI0_MXNA1 Y A VSS VSS nm1p2_svt_lp W=235n L=6e-08 MR=1
+MMI0_MXNA1_2 Y A VSS VSS nm1p2_svt_lp W=235n L=6e-08 MR=1
+MMI0_MXPA1_2 Y A XI0_p1__2 VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA2_2 XI0_p1__2 B VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1 Y A XI0_p1 VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA2 XI0_p1 B VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_PCNTER_CNT6B
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_PCNTER_CNT6B CLK CO[5] CO[4] CO[3] CO[2] CO[1] CO[0] DVDD DVSS EN 
++ RST
+*.PININFO CLK:I EN:I RST:I CO[5]:O CO[4]:O CO[3]:O CO[2]:O CO[1]:O CO[0]:O 
+*.PININFO DVDD:B DVSS:B
+XI2 RST DVDD DVSS RSTBUF / BUFX2H9R
+XI1 EN DVDD DVSS ENBUF / BUFX2H9R
+XI3 CLK DVDD DVSS CLKBUF / BUFX6H9R
+XI44 CLKBUF D5 CO[4] COB[4] ENBUF DVDD DVSS / DFFRX4H9R
+XI42 CLKBUF D4 CO[3] COB[3] ENBUF DVDD DVSS / DFFRX4H9R
+XI37 CLKBUF D3 CO[2] COB[2] ENBUF DVDD DVSS / DFFRX4H9R
+XI49 CLKBUF D5 CO[5] COB[5] ENBUF DVDD DVSS / DFFRX4H9R
+XI29 CLKBUF D2 CO[1] COB[1] ENBUF DVDD DVSS / DFFRX4H9R
+XI8 CLKBUF D1 Q1I Q1NI ENBUF DVDD DVSS / DFFRX4H9R
+XI48 CO[4] XS4 DVDD DVSS XS5 / NAND2X2H9R
+XI38 CO[2] XS2 DVDD DVSS XS3 / NAND2X2H9R
+XI4 RSTBUF Q1BX DVDD DVSS D1 / NAND2X2H9R
+XI28 Q1B DVDD DVSS Q1BX / INVX2H9R
+XI25 ENBUF DVDD DVSS ENB / INVX2H9R
+XI27 ENB Q1NI DVDD DVSS Q1B / OR2X2H9R
+XI26 ENB Q1I DVDD DVSS CO[0] / OR2X2H9R
+XI51 DX5 RSTBUF DVDD DVSS D5 / AND2X2H9R
+XI46 DX5 RSTBUF DVDD DVSS D5 / AND2X2H9R
+XI40 DX4 RSTBUF DVDD DVSS D4 / AND2X2H9R
+XI36 D3X RSTBUF DVDD DVSS D3 / AND2X2H9R
+XI30 D2X RSTBUF DVDD DVSS D2 / AND2X2H9R
+XI50 COB[5] CO[5] XS5 DVDD DVSS DX5 / MUX2X2H9R
+XI45 CO[4] COB[4] XS4 DVDD DVSS DX5 / MUX2X2H9R
+XI41 COB[3] CO[3] XS3 DVDD DVSS DX4 / MUX2X2H9R
+XI35 CO[2] COB[2] XS2 DVDD DVSS D3X / MUX2X2H9R
+XI31 CO[1] COB[1] CO[0] DVDD DVSS D2X / MUX2X2H9R
+XI43 XS3 COB[3] DVDD DVSS XS4 / NOR2X2H9R
+XI33 COB[1] Q1B DVDD DVSS XS2 / NOR2X2H9R
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    XNOR2X2H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT XNOR2X2H9R A B VDD VSS Y
+*.PININFO A:B B:B VDD:B VSS:B Y:B
+MMI0_MXNA1 na A VSS VSS nm1p2_svt_lp W=320n L=6e-08 MR=1
+MMI0_MXNA1_2 na A VSS VSS nm1p2_svt_lp W=320n L=6e-08 MR=1
+MMI4_MXNOE Y A bb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXNOE_2 Y A bb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXNOE Y na nb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXNOE_2 Y na nb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI3_MXNA1 bb nb VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI3_MXNA1_2 bb nb VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI1_MXNA1 nb B VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI1_MXNA1_2 nb B VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXPOEN Y na bb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXPOEN_2 Y na bb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI0_MXPA1 na A VDD VDD pm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI0_MXPA1_2 na A VDD VDD pm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI2_MXPOEN Y A nb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXPOEN_2 Y A nb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI3_MXPA1 bb nb VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI3_MXPA1_2 bb nb VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1 nb B VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 nb B VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    XOR2X2H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT XOR2X2H9R A B VDD VSS Y
+*.PININFO A:B B:B VDD:B VSS:B Y:B
+MMI0_MXNA1 na A VSS VSS nm1p2_svt_lp W=320n L=6e-08 MR=1
+MMI0_MXNA1_2 na A VSS VSS nm1p2_svt_lp W=320n L=6e-08 MR=1
+MMI4_MXNOE Y na bb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXNOE_2 Y na bb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXNOE Y A nb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXNOE_2 Y A nb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI3_MXNA1 bb nb VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI3_MXNA1_2 bb nb VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI1_MXNA1 nb B VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI1_MXNA1_2 nb B VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXPOEN Y A bb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXPOEN_2 Y A bb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI0_MXPA1 na A VDD VDD pm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI0_MXPA1_2 na A VDD VDD pm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI2_MXPOEN Y na nb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXPOEN_2 Y na nb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI3_MXPA1 bb nb VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI3_MXPA1_2 bb nb VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1 nb B VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 nb B VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    NAND4X2H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT NAND4X2H9R A B C D VDD VSS Y
+*.PININFO A:B B:B C:B D:B VDD:B VSS:B Y:B
+MMI0_MXPA3 Y C VDD VDD pm1p2_svt_lp W=470n L=6e-08 MR=1
+MMI0_MXPA4 Y D VDD VDD pm1p2_svt_lp W=470n L=6e-08 MR=1
+MMI0_MXPA2 Y B VDD VDD pm1p2_svt_lp W=470n L=6e-08 MR=1
+MMI0_MXPA1 Y A VDD VDD pm1p2_svt_lp W=470n L=6e-08 MR=1
+MMI0_MXNA3_2 XI0_n2 C XI0_n1__2 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA4_2 XI0_n1__2 D VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA4 XI0_n1 D VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA3 XI0_n2 C XI0_n1 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA2_2 XI0_n3__2 B XI0_n2 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA1_2 Y A XI0_n3__2 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA2 XI0_n3 B XI0_n2 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI0_MXNA1 Y A XI0_n3 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_PCNTER_COMP6B
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_PCNTER_COMP6B CO[5] CO[4] CO[3] CO[2] CO[1] CO[0] DVDD DVSS LOAD 
++ N[5] N[4] N[3] N[2] N[1] N[0] OUT RST
+*.PININFO CO[5]:I CO[4]:I CO[3]:I CO[2]:I CO[1]:I CO[0]:I LOAD:I N[5]:I N[4]:I 
+*.PININFO N[3]:I N[2]:I N[1]:I N[0]:I OUT:O RST:O DVDD:B DVSS:B
+XI9 N[5] CO[5] DVDD DVSS XX[3] / XNOR2X2H9R
+XI1 N[0] CO[0] DVDD DVSS XX[0] / XNOR2X2H9R
+XI5 N[3] CO[3] DVDD DVSS S[3] / XOR2X2H9R
+XI4 N[4] CO[4] DVDD DVSS S[4] / XOR2X2H9R
+XI3 N[2] CO[2] DVDD DVSS S[2] / XOR2X2H9R
+XI2 N[1] CO[1] DVDD DVSS S[1] / XOR2X2H9R
+XI11 LOAD XINT DVDD DVSS OUT / NOR2X2H9R
+XI7 S[4] S[3] DVDD DVSS XX[2] / NOR2X2H9R
+XI6 S[1] S[2] DVDD DVSS XX[1] / NOR2X2H9R
+XI8 XX[3] XX[2] XX[1] XX[0] DVDD DVSS XINT / NAND4X2H9R
+XI10 XINT DVDD DVSS RST / BUFX2H9R
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    BUFX4H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT BUFX4H9R A VDD VSS Y
+*.PININFO A:B VDD:B VSS:B Y:B
+MMI0_MXNA1 ny A VSS VSS nm1p2_svt_lp W=365n L=6e-08 MR=1
+MMI0_MXNA1_2 ny A VSS VSS nm1p2_svt_lp W=365n L=6e-08 MR=1
+MMI0_MXNA1_3 ny A VSS VSS nm1p2_svt_lp W=365n L=6e-08 MR=1
+MMI1_MXNA1 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_2 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_3 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_4 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA1 ny A VDD VDD pm1p2_svt_lp W=510n L=6e-08 MR=1
+MMI0_MXPA1_2 ny A VDD VDD pm1p2_svt_lp W=510n L=6e-08 MR=1
+MMI0_MXPA1_3 ny A VDD VDD pm1p2_svt_lp W=510n L=6e-08 MR=1
+MMI1_MXPA1 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_3 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_4 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_PCNTER
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_PCNTER CLK DIVOUT DVDD DVSS EN N[5] N[4] N[3] N[2] N[1] N[0] RST
+*.PININFO CLK:I EN:I N[5]:I N[4]:I N[3]:I N[2]:I N[1]:I N[0]:I DIVOUT:O RST:O 
+*.PININFO DVDD:B DVSS:B
+XI1 CLKBUF CO[5] CO[4] CO[3] CO[2] CO[1] CO[0] DVDD DVSS ENBUF RST / 
++ PLL_PCNTER_CNT6B
+XI2 CO[5] CO[4] CO[3] CO[2] CO[1] CO[0] DVDD DVSS DIVOUT N[5] N[4] N[3] N[2] 
++ N[1] N[0] CMPOUT RST / PLL_PCNTER_COMP6B
+XI4 EN DVDD DVSS ENBUF / BUFX1H9R
+XI3 CLK DVDD DVSS CLKBUF / BUFX4H9R
+XI5 CLKBUF CMPOUT QX net15 ENBUF DVDD DVSS / DFFRX4H9R
+XI6 QX DVDD DVSS DIVOUT / BUFX2H9R
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    AND2X4H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT AND2X4H9R A B VDD VSS Y
+*.PININFO A:B B:B VDD:B VSS:B Y:B
+MMI0_MXNA1_2 ny A XI0_n1__2 VSS nm1p2_svt_lp W=485n L=6e-08 MR=1
+MMI0_MXNA2_2 XI0_n1__2 B VSS VSS nm1p2_svt_lp W=485n L=6e-08 MR=1
+MMI0_MXNA1 ny A XI0_n1 VSS nm1p2_svt_lp W=485n L=6e-08 MR=1
+MMI0_MXNA2 XI0_n1 B VSS VSS nm1p2_svt_lp W=485n L=6e-08 MR=1
+MMI1_MXNA1 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_2 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_3 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_4 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA2 ny B VDD VDD pm1p2_svt_lp W=405n L=6e-08 MR=1
+MMI0_MXPA1 ny A VDD VDD pm1p2_svt_lp W=405n L=6e-08 MR=1
+MMI0_MXPA1_2 ny A VDD VDD pm1p2_svt_lp W=405n L=6e-08 MR=1
+MMI0_MXPA2_2 ny B VDD VDD pm1p2_svt_lp W=405n L=6e-08 MR=1
+MMI1_MXPA1 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_3 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_4 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    MUX2X4H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT MUX2X4H9R A B S0 VDD VSS Y
+*.PININFO A:B B:B S0:B VDD:B VSS:B Y:B
+MMI5_MXPA2 bs0 S0 VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI5_MXPA1 bs0 B VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI5_MXPA1_2 bs0 B VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI5_MXPA2_2 bs0 S0 VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI2_MXPA1 ns0 S0 VDD VDD pm1p2_svt_lp W=435n L=6e-08 MR=1
+MMI2_MXPA1_2 ns0 S0 VDD VDD pm1p2_svt_lp W=435n L=6e-08 MR=1
+MMI4_MXPA2 ans0 ns0 VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI4_MXPA2_2 ans0 ns0 VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI4_MXPA1 ans0 A VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI4_MXPA1_2 ans0 A VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI3_MXPA2 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1_2 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA2_2 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA2_3 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1_3 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1_4 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA2_4 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI5_MXNA1_2 bs0 B XI5_n1__2 VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI5_MXNA2_2 XI5_n1__2 S0 VSS VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI5_MXNA1 bs0 B XI5_n1 VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI5_MXNA2 XI5_n1 S0 VSS VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI4_MXNA2_2 XI4_n1__2 ns0 VSS VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI4_MXNA1_2 ans0 A XI4_n1__2 VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI4_MXNA1 ans0 A XI4_n1 VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI4_MXNA2 XI4_n1 ns0 VSS VSS nm1p2_svt_lp W=445n L=6e-08 MR=1
+MMI3_MXNA2_2 XI3_n1__2 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1_2 Y ans0 XI3_n1__2 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1_3 Y ans0 XI3_n1__3 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA2_3 XI3_n1__3 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA2_4 XI3_n1__4 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1_4 Y ans0 XI3_n1__4 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1 Y ans0 XI3_n1 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA2 XI3_n1 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI2_MXNA1 ns0 S0 VSS VSS nm1p2_svt_lp W=285n L=6e-08 MR=1
+MMI2_MXNA1_2 ns0 S0 VSS VSS nm1p2_svt_lp W=285n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    XOR2X4H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT XOR2X4H9R A B VDD VSS Y
+*.PININFO A:B B:B VDD:B VSS:B Y:B
+MMI2_MXNOE Y A nb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXNOE_2 Y A nb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXNOE_3 Y A nb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXNOE_4 Y A nb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI3_MXNA1 bb nb VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI3_MXNA1_2 bb nb VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI3_MXNA1_3 bb nb VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI3_MXNA1_4 bb nb VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI1_MXNA1 nb B VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI1_MXNA1_2 nb B VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI1_MXNA1_3 nb B VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI1_MXNA1_4 nb B VSS VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI0_MXNA1 na A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXNA1_2 na A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI4_MXNOE Y na bb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXNOE_2 Y na bb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXNOE_3 Y na bb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXNOE_4 Y na bb VSS nm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXPOEN Y A bb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXPOEN_2 Y A bb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXPOEN_3 Y A bb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI4_MXPOEN_4 Y A bb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI3_MXPA1 bb nb VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI3_MXPA1_2 bb nb VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI3_MXPA1_3 bb nb VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI3_MXPA1_4 bb nb VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1 nb B VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 nb B VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_3 nb B VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_4 nb B VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1 na A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1_2 na A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI2_MXPOEN Y na nb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXPOEN_2 Y na nb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXPOEN_3 Y na nb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+MMI2_MXPOEN_4 Y na nb VDD pm1p2_svt_lp W=440n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    OR2X4H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT OR2X4H9R A B VDD VSS Y
+*.PININFO A:B B:B VDD:B VSS:B Y:B
+MMI0_MXNA2 ny B VSS VSS nm1p2_svt_lp W=345n L=6e-08 MR=1
+MMI0_MXNA1 ny A VSS VSS nm1p2_svt_lp W=345n L=6e-08 MR=1
+MMI0_MXNA1_2 ny A VSS VSS nm1p2_svt_lp W=3e-07 L=6e-08 MR=1
+MMI0_MXNA2_2 ny B VSS VSS nm1p2_svt_lp W=3e-07 L=6e-08 MR=1
+MMI1_MXNA1 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_2 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_3 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_4 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA1_2 ny A XI0_p1__2 VDD pm1p2_svt_lp W=555n L=6e-08 MR=1
+MMI0_MXPA2_2 XI0_p1__2 B VDD VDD pm1p2_svt_lp W=555n L=6e-08 MR=1
+MMI0_MXPA2_3 XI0_p1__3 B VDD VDD pm1p2_svt_lp W=555n L=6e-08 MR=1
+MMI0_MXPA1_3 ny A XI0_p1__3 VDD pm1p2_svt_lp W=555n L=6e-08 MR=1
+MMI0_MXPA1 ny A XI0_p1 VDD pm1p2_svt_lp W=555n L=6e-08 MR=1
+MMI0_MXPA2 XI0_p1 B VDD VDD pm1p2_svt_lp W=555n L=6e-08 MR=1
+MMI1_MXPA1 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_3 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_4 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_SCNTER
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_SCNTER CLK DVDD DVSS EN MC N[1] N[0] RST
+*.PININFO CLK:I EN:I N[1]:I N[0]:I RST:I MC:O DVDD:B DVSS:B
+XI2 RST DVDD DVSS RSTBUF / BUFX1H9R
+XI1 EN DVDD DVSS ENBUF / BUFX1H9R
+XI15 net1 DVDD DVSS MC / BUFX4H9R
+XI3 CLK DVDD DVSS CLKBUF / BUFX4H9R
+XI6 D2X RSTBUF DVDD DVSS D2 / AND2X4H9R
+XI4 D1X RSTBUF DVDD DVSS D1 / AND2X4H9R
+XI13 CLKBUF S0 net1 net2 ENBUF DVDD DVSS / DFFRX4H9R
+XI8 CLKBUF D2 Q2 Q2N ENBUF DVDD DVSS / DFFRX4H9R
+XI16 CLKBUF D1 Q1 Q1N ENBUF DVDD DVSS / DFFRX4H9R
+XI9 Q2 D2XX S0 DVDD DVSS D2X / MUX2X4H9R
+XI7 Q2 Q2N Q1 DVDD DVSS D2XX / MUX2X4H9R
+XI5 Q1 Q1N S0 DVDD DVSS D1X / MUX2X4H9R
+XI11 N[0] Q1 DVDD DVSS XOR0 / XOR2X4H9R
+XI10 N[1] Q2 DVDD DVSS XOR1 / XOR2X4H9R
+XI12 XOR1 XOR0 DVDD DVSS S0 / OR2X4H9R
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_DMD
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_DMD CKIN DVDD DVSS EN FBKOUT N[7] N[6] N[5] N[4] N[3] N[2] N[1] 
++ N[0]
+*.PININFO CKIN:I EN:I N[7]:I N[6]:I N[5]:I N[4]:I N[3]:I N[2]:I N[1]:I N[0]:I 
+*.PININFO FBKOUT:O DVDD:B DVSS:B
+XI1 CLK45 CKIN DVDD DVSS RN MC / PLL_DIV45
+XI2 CLK45 DOUT DVDD DVSS RN N[7] N[6] N[5] N[4] N[3] N[2] RST / PLL_PCNTER
+XI3 CLK45 DVDD DVSS RN MC N[1] N[0] RST / PLL_SCNTER
+XI4 EN DVDD DVSS RN / BUFX1H9R
+XI5 CKIN DOUT DQ net5 RN DVDD DVSS / DFFRX4H9R
+XI7 DQ DVDD DVSS FBKOUT / BUFX4H9R
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_IBIAS
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_IBIAS AVDD AVSS EN IB10U
+*.PININFO EN:I IB10U:O AVDD:B AVSS:B
+MNM1 VBN ENB AVSS AVSS nm1p2_svt_lp W=4u L=200n MR=1
+MNM4 AVSS AVSS AVSS AVSS nm1p2_svt_lp W=4u L=2u MR=4
+MNM0 IB10U VBNL AVSS AVSS nm1p2_svt_lp W=4u L=4u MR=4
+MNM2 VBN VBN AVSS AVSS nm1p2_svt_lp W=4u L=4u MR=4
+MPM0 net1 ENB AVDD AVDD pm1p2_svt_lp W=4u L=120n MR=2
+XI0 EN AVDD AVSS ENB / INVX1H9R
+XI4<1> AVSS VBNL / unitcap_nm1p2_1pf
+XI4<0> AVSS VBNL / unitcap_nm1p2_1pf
+XI3<3> AVSS VBN / unitcap_nm1p2_1pf
+XI3<2> AVSS VBN / unitcap_nm1p2_1pf
+XI3<1> AVSS VBN / unitcap_nm1p2_1pf
+XI3<0> AVSS VBN / unitcap_nm1p2_1pf
+XR0 AVSS AVSS re_ppo_sab_2t R=3.705425K W=2u L=10u MR=1
+XR1 net1 VBN re_ppo_sab_2t R=57.31245K W=1u L=76u MR=1
+XR3 VBN VBNL re_ppo_sab_2t R=100.2968K W=1u L=133u MR=1
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    BUFX16H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT BUFX16H9R A VDD VSS Y
+*.PININFO A:B VDD:B VSS:B Y:B
+MMI0_MXNA1 ny A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXNA1_2 ny A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXNA1_3 ny A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXNA1_4 ny A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXNA1_5 ny A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXNA1_6 ny A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXNA1_7 ny A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXNA1_8 ny A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXNA1_9 ny A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXNA1_10 ny A VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_2 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_3 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_4 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_5 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_6 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_7 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_8 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_9 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_10 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_11 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_12 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_13 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_14 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_15 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI1_MXNA1_16 Y ny VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI0_MXPA1 ny A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1_2 ny A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1_3 ny A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1_4 ny A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1_5 ny A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1_6 ny A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1_7 ny A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1_8 ny A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1_9 ny A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI0_MXPA1_10 ny A VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_2 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_3 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_4 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_5 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_6 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_7 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_8 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_9 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_10 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_11 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_12 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_13 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_14 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_15 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI1_MXPA1_16 Y ny VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_TESTDIV
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_TESTDIV CKIN CKTST DVDD DVSS ENTST
+*.PININFO CKIN:I ENTST:I CKTST:O DVDD:B DVSS:B
+XI1 ENTST DVDD DVSS ENBUF / BUFX2H9R
+XI8 DIV64 DVDD DVSS CKX / BUFX4H9R
+XI2 CKIN DVDD DVSS CKBUF / BUFX4H9R
+XI7 DIV32 net6 DIV64 net6 ENBUF DVDD DVSS / DFFRX4H9R
+XI6 DIV16 net4 DIV32 net4 ENBUF DVDD DVSS / DFFRX4H9R
+XI5 DIV4 net5 DIV8 net5 ENBUF DVDD DVSS / DFFRX4H9R
+XI4 DIV8 net1 DIV16 net1 ENBUF DVDD DVSS / DFFRX4H9R
+XI3 DIV2 net2 DIV4 net2 ENBUF DVDD DVSS / DFFRX4H9R
+XI16 CKBUF net3 DIV2 net3 ENBUF DVDD DVSS / DFFRX4H9R
+XI9 CKX DVDD DVSS CKTST / BUFX16H9R
+.ENDS
+
+************************************************************************
+* Library Name: ics55_LLSC_H9CR_M2
+* Cell Name:    MUX2X6H9R
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT MUX2X6H9R A B S0 VDD VSS Y
+*.PININFO A:B B:B S0:B VDD:B VSS:B Y:B
+MMI5_MXPA1 bs0 B VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI5_MXPA2 bs0 S0 VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI5_MXPA2_2 bs0 S0 VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI5_MXPA1_2 bs0 B VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI5_MXPA1_3 bs0 B VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI5_MXPA2_3 bs0 S0 VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI3_MXPA2 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1_2 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA2_2 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA2_3 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1_3 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1_4 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA2_4 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA2_5 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1_5 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA1_6 Y ans0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI3_MXPA2_6 Y bs0 VDD VDD pm1p2_svt_lp W=395n L=6e-08 MR=1
+MMI2_MXPA1 ns0 S0 VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI2_MXPA1_2 ns0 S0 VDD VDD pm1p2_svt_lp W=585n L=6e-08 MR=1
+MMI4_MXPA2 ans0 ns0 VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI4_MXPA2_2 ans0 ns0 VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI4_MXPA2_3 ans0 ns0 VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI4_MXPA1 ans0 A VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI4_MXPA1_2 ans0 A VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI4_MXPA1_3 ans0 A VDD VDD pm1p2_svt_lp W=490n L=6e-08 MR=1
+MMI5_MXNA1_2 bs0 B XI5_n1__2 VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI5_MXNA2_2 XI5_n1__2 S0 VSS VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI5_MXNA2_3 XI5_n1__3 S0 VSS VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI5_MXNA1_3 bs0 B XI5_n1__3 VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI5_MXNA1 bs0 B XI5_n1 VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI5_MXNA2 XI5_n1 S0 VSS VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI4_MXNA2_2 XI4_n1__2 ns0 VSS VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI4_MXNA1_2 ans0 A XI4_n1__2 VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI4_MXNA1_3 ans0 A XI4_n1__3 VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI4_MXNA2_3 XI4_n1__3 ns0 VSS VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI4_MXNA2 XI4_n1 ns0 VSS VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI4_MXNA1 ans0 A XI4_n1 VSS nm1p2_svt_lp W=450n L=6e-08 MR=1
+MMI3_MXNA2_2 XI3_n1__2 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1_2 Y ans0 XI3_n1__2 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1_3 Y ans0 XI3_n1__3 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA2_3 XI3_n1__3 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA2_4 XI3_n1__4 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1_4 Y ans0 XI3_n1__4 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1_5 Y ans0 XI3_n1__5 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA2_5 XI3_n1__5 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA2_6 XI3_n1__6 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1_6 Y ans0 XI3_n1__6 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA1 Y ans0 XI3_n1 VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI3_MXNA2 XI3_n1 bs0 VSS VSS nm1p2_svt_lp W=495n L=6e-08 MR=1
+MMI2_MXNA1 ns0 S0 VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+MMI2_MXNA1_2 ns0 S0 VSS VSS nm1p2_svt_lp W=420n L=6e-08 MR=1
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_CKDRV
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_CKDRV BP CKIN CKOUT1 CKOUT2 CKREF DVDD DVSS EN OD[1] OD[0]
+*.PININFO BP:I CKIN:I CKREF:I EN:I OD[1]:I OD[0]:I CKOUT1:O CKOUT2:O DVDD:B 
+*.PININFO DVSS:B
+XI7 DIV4 net2 DIV8 net2 RN DVDD DVSS / DFFRX4H9R
+XI6 DIV2 net3 DIV4 net3 RN DVDD DVSS / DFFRX4H9R
+XI16 CKBUF net1 DIV2 net1 RN DVDD DVSS / DFFRX4H9R
+XI4 OD[1] DVDD DVSS SELB1 / INVX1H9R
+XI3 SELB1 DVDD DVSS SEL1 / INVX1H9R
+XI2 SELB0 DVDD DVSS SEL0 / INVX1H9R
+XI1 OD[0] DVDD DVSS SELB0 / INVX1H9R
+XI13 CKREF DVDD DVSS CKREFPRE / BUFX4H9R
+XI15 CKIN DVDD DVSS CKBUF / BUFX4H9R
+XI11 BP DVDD DVSS BYPASS / BUFX1H9R
+XI5 EN DVDD DVSS RN / BUFX1H9R
+XI12 CKMUXPRE CKREFPRE BYPASS DVDD DVSS CKOUTX1 / MUX2X6H9R
+XI10 CKMUXA CKMUXB SEL1 DVDD DVSS CKMUXPRE / MUX2X6H9R
+XI9 DIV4 DIV8 SEL0 DVDD DVSS CKMUXB / MUX2X6H9R
+XI8 CKBUF DIV2 SEL0 DVDD DVSS CKMUXA / MUX2X6H9R
+XI18<2> CKOUTX2 DVDD DVSS CKOUT2 / BUFX16H9R
+XI18<1> CKOUTX2 DVDD DVSS CKOUT2 / BUFX16H9R
+XI18<0> CKOUTX2 DVDD DVSS CKOUT2 / BUFX16H9R
+XI17 CKOUTX1 DVDD DVSS CKOUTX2 / BUFX16H9R
+XI14<2> CKOUTX2 DVDD DVSS CKOUT1 / BUFX16H9R
+XI14<1> CKOUTX2 DVDD DVSS CKOUT1 / BUFX16H9R
+XI14<0> CKOUTX2 DVDD DVSS CKOUT1 / BUFX16H9R
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_FBKSEL
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_FBKSEL CKIN CKOUT DVDD DVSS EN SELECT
+*.PININFO CKIN:I EN:I SELECT:I CKOUT:O DVDD:B DVSS:B
+XI6 CKMUXPRE DVDD DVSS CKOUT / BUFX4H9R
+XI5 CKIN DVDD DVSS CLKBUF / BUFX4H9R
+XI2 SELECT DVDD DVSS SELBUF / BUFX4H9R
+XI1 EN DVDD DVSS ENBUF / BUFX2H9R
+XI7 CLKBUF net3 DIV2PRE net3 RN DVDD DVSS / DFFRX4H9R
+XI3 ENBUF SELBUF DVDD DVSS RN / AND2X2H9R
+XI10 CLKBUF DIV2PRE SELBUF DVDD DVSS CKMUXPRE / MUX2X6H9R
+.ENDS
+
+************************************************************************
+* Library Name: PLL55N
+* Cell Name:    PLL_TOP
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT PLL_TOP AVDD AVSS BP CKOUT1 CKOUT2 CKTST DVDD DVDD_DRV DVSS DVSS_DRV 
++ EN N[7] N[6] N[5] N[4] N[3] N[2] N[1] N[0] OD[1] OD[0] REFCLK SELECT
+*.PININFO BP:I DVDD_DRV:I DVSS_DRV:I EN:I N[7]:I N[6]:I N[5]:I N[4]:I N[3]:I 
+*.PININFO N[2]:I N[1]:I N[0]:I OD[1]:I OD[0]:I REFCLK:I SELECT:I CKOUT1:O 
+*.PININFO CKOUT2:O CKTST:O AVDD:B AVSS:B DVDD:B DVSS:B
+XI0 DN AVDD AVSS ENA REFCLKBUF FBKCLK UP / PLL_PFD
+XI1 AVDD AVSS DN ENA IB10U UP VCTRL / PLL_CP
+XI2 AVDD AVSS ENA IVCO VCTRL / PLL_LPF
+XI3 AVSS CKOUT DVDD DVSS IVCO EN / PLL_VCO
+XI4 CKSEL DVDD DVSS EN FBKPRE N[7] N[6] N[5] N[4] N[3] N[2] N[1] N[0] / PLL_DMD
+XI10 AVDD AVSS ENA IB10U / PLL_IBIAS
+XI12 CKOUT CKTST DVDD DVSS EN / PLL_TESTDIV
+XI14 net1 AVDD AVSS FBKCLK / BUFX4H9R
+XI13 BP CKOUT CKOUT1 CKOUT2 REFCLK DVDD_DRV DVSS_DRV EN OD[1] OD[0] / PLL_CKDRV
+XI16 net4 AVDD AVSS ENA / BUFX2H9R
+XR1 net1 FBKPRE re_ppo_sab_2t R=1.240659K W=420n L=620n MR=1
+XR0 net4 EN re_ppo_sab_2t R=1.240659K W=420n L=620n MR=1
+MNM3 DVSS DVDD DVSS DVSS nm1p2_svt_lp W=10u L=8.6u MR=4
+MNM1 net1 AVSS AVSS AVSS nm1p2_svt_lp W=620n L=90n MR=6
+MNM0 net4 AVSS AVSS AVSS nm1p2_svt_lp W=620n L=90n MR=6
+XI17 ENA REFCLK AVDD AVSS REFCLKBUF / AND2X2H9R
+XI18 CKOUT CKSEL DVDD DVSS EN SELECT / PLL_FBKSEL
+XI19<0> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<1> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<2> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<3> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<4> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<5> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<6> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<7> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<8> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<9> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<10> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<11> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<12> DVSS DVDD / unitcap_nm1p2_1pf
+XI19<13> DVSS DVDD / unitcap_nm1p2_1pf
+.ENDS

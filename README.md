@@ -13,12 +13,15 @@ README.md
 verilog/PLL_TOP.behavioral.v
 verilog/PLL_TOP.blackbox.v
 lef/PLL_TOP.lef
+cdl/PLL_TOP.cdl
 lib/PLL_TOP_min.lib
 lib/PLL_TOP_typ.lib
 lib/PLL_TOP_max.lib
 ```
 
 Use the behavioral Verilog model for functional simulation, the blackbox model for synthesis and netlist elaboration, LEF for placement and routing, and Liberty for cell and pin information.
+
+For layout versus schematic (LVS) checks, use [`cdl/PLL_TOP.cdl`](cdl/PLL_TOP.cdl) as the reference netlist. When instantiating the PLL in CDL, follow the pin order in `.SUBCKT PLL_TOP`, which differs from the Verilog port order.
 
 The three Liberty files describe these operating conditions:
 
@@ -98,6 +101,6 @@ In PLL mode (`BP=0`), `CKOUT1` and `CKOUT2` run at `FVCO/DOUT`. In bypass mode (
 
 This `PLL_TOP` version has been fabricated as part of an SoC and operated successfully during board bring-up.
 
-The repository name follows the [open-pdks IP naming convention](https://github.com/fossi-foundation/open-pdks#ip-naming-conventions): `ics55_ecos_pll`. `PLL_TOP` is the stable top-level cell name shared by the Verilog, LEF, and Liberty views.
+The repository name follows the [open-pdks IP naming convention](https://github.com/fossi-foundation/open-pdks#ip-naming-conventions): `ics55_ecos_pll`. `PLL_TOP` is the stable top-level cell name shared by the Verilog, LEF, CDL, and Liberty views.
 
 For another ICS55 package using the same view-oriented layout, see [ICsprout 55 IO](https://github.com/openecos-projects/icsprout55-pdk/tree/main/IP/IO/ICsprout_55LLULP1233_IO_251013).
